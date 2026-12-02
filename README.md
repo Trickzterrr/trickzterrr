@@ -30,4 +30,4 @@
   <br>
 </details>
 
-  <p align="center"><img src="https://i.postimg.cc/gjmMd3q8/Untitled33-20261202083307.png" width="550">
+  <p align="center"><img src="https://i.postimg.cc/3xYDBnrP/Untitled34-20261202083945.png" width="550">
