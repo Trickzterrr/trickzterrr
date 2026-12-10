@@ -24,7 +24,7 @@
     <sub>  <p align="center"> ! nominations !
           </div>
       <p align="center">  
-<sub><a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/piddlesjet">@pt-piddles.jet</a>, <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> & <a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a> , Pony Town's Ultron</sub>
+<sub><a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/piddlesjet">@pt-piddles.jet</a>, <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> <a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a>, <a href="https://github.com/bunny-town">@bunny-town</a> , Pony Town's Ultron</sub>
     <br>
 <p align="center"><sub><a href="https://github.com/marvelous-pt">@marvelous-pt</a> , Pony Town's Nam-gyu & the #1 Gorr the God Butcher x Ultron Shipper !</sub>
  <br><br>
