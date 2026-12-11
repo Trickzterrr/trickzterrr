@@ -24,7 +24,7 @@
     <sub>  <p align="center"> ! nominations !
           </div>
       <p align="center">  
-<sub><a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/piddlesjet">@pt-piddles.jet</a>, <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> <a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a>, <a href="https://github.com/bunny-town">@bunny-town</a>, <a href="https://github.com/marvelous-pt">@marvelous-pt</a></sub>, <a href="https://github.com/pt-of-christmas">@pt-of-christmas</a> ,
+<sub><a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a>, <a href="https://github.com/pt-everypony">@pt-everypony</a>, <a href="https://github.com/pt-fashion">@pt-fashion</a>, <a href="https://github.com/piddlesjet">@pt-piddles.jet</a>, <a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> <a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a>, <a href="https://github.com/bunny-town">@bunny-town</a>, <a href="https://github.com/marvelous-pt">@marvelous-pt</a></sub>, <a href="https://github.com/pt-of-christmas">@pt-of-christmas</a>, <a href="https://github.com/pt-fandom">@pt-fandom</a> ,
     <br>
  <br><br>
 
