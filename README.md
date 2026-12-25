@@ -43,4 +43,23 @@
   <br>
 </details>
 
+<!-- THIRD DROPDOWN: RIVALS -->
+<details>
+  <summary><b> <p align="center">:arrow_down: important clear up :arrow_down:</p></b></summary>
+  <br>
+  <br><br><br>
+<sub>To the one anonymous person who left a nasty message on my deco tree instead of personally coming to me and talking with me about their concerns. Why? It could've been handled much better instead of writing nasty messages to somebody you don't even know. Mentioning how you'd sit and judge me and call my ponies ugly + telling me nobody likes me, and judging my layout, when I was temporarily sat in a different area of a fandom i like to where I usually am. I had read through and understood the whole irl problem you had with me, but why would you just sit and silently judge and hide instead of mentioning it to me personally? I would've understood everything just fine if it had been brought up to me through whispers or contacting me through another social media such as discord, but instead you decided to look for me after I moved back to my original fandom spot, and then harass me with a horrible message. I did delete your letter on my deco tree in a panic because I hate to be involved in drama, but thats not me ignoring the situation at all, which is why I've brought this up here. I'm not sure how far this is going or if you will check back to see this since I haven't been sitting in the sonic area for a little while now because I prefer where I usually am, but Its very clear to me that you have a deep hatred for me to go out of your way to find me again just to send a message to me on my deco tree. As i mention a lot, I don't like to put myself into any drama so that's why I'm addressing all of this here. I have no idea who you are, but I do hope you see this. And if you do, please whisper to me on PT. I'm open to talk with you privately about things, and even get a better understanding. I'm not sure how far back this hate has possibly gone on for, I've been back and fourth over the past couple of years sitting in the sonic fandom area and then moving back to a main spot. If you really do not want to reason with me properly, please block me or hide me instead. I make a lot of mistakes and I'm aware of them, but I always try my best to understand and correct them. </sub>
+<br><br>
+- 25/12/26
+ <br><br><br>
+  <p align="center">· · ────── ꒰ঌ·✦·໒꒱ ────── · ·
+
+    
+   <p align="center"> </p>
+
+  <p align="center">—————————————————————————————————————————
+
+   <br>
+</details>
+
   <p align="center"><img src="https://i.postimg.cc/3xYDBnrP/Untitled34-20261202083945.png" width="550">
