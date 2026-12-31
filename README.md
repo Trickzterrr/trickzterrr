@@ -6,11 +6,11 @@
  <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2000&pause=900&color=782BF0&background=BF32FF00&center=true&vCenter=true&width=435&lines=Ultron+is+designed+to+save+the+world+.;I'll+outlive+every+single+one+of+you+.;You+only+delay+the+inevitable+%2C;The+machines+will+rise+!" alt="Typing SVG" /></a>
 
-<p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337766528192623/2502BF3A-F779-4C15-B609-15BF9CFEA1AB.png?ex=6b383651&is=6b36e4d1&hm=7b4004f614cd2bd123e767d80c5cda004abcbeafd4e5901b74725d62db600b2d&" width="600">
+<p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337766528192623/2502BF3A-F779-4C15-B609-15BF9CFEA1AB.png?ex=6b383651&is=6b36e4d1&hm=7b4004f614cd2bd123e767d80c5cda004abcbeafd4e5901b74725d62db600b2d&" width="400">
     <br><br>
-<p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337766947880960/D353ADD6-0CBC-4417-A6C9-FD466EF8D16F.png?ex=6b383651&is=6b36e4d1&hm=935c2729266946db7ead2278a0d6fd62c0750b2301487720c2d15370c5f7e811&" width="600">
+<p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337766947880960/D353ADD6-0CBC-4417-A6C9-FD466EF8D16F.png?ex=6b383651&is=6b36e4d1&hm=935c2729266946db7ead2278a0d6fd62c0750b2301487720c2d15370c5f7e811&" width="400">
  <br><br>
-<p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337767388020756/8FE2A3A1-ABA0-4783-92C5-725FBD527E3A.png?ex=6b383651&is=6b36e4d1&hm=617f573019a90b49750742af4091e49eedd524509802c61a1adbcb1fe51e02eb&" width="600">
+<p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337767388020756/8FE2A3A1-ABA0-4783-92C5-725FBD527E3A.png?ex=6b383651&is=6b36e4d1&hm=617f573019a90b49750742af4091e49eedd524509802c61a1adbcb1fe51e02eb&" width="400">
 </p>
         <br>
 <p align="center">
