@@ -2,7 +2,7 @@
   <table>
     <thead>
       <tr>
-        <th align="center"><img src="title.svg" alt="Sign My Webs!" /></th>
+        <th align="center"><img src="title.svg" alt="peace in our time" /></th>
       </tr>
     </thead>
     <tbody>
