@@ -38,21 +38,34 @@
  <p align="center">
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=15&duration=2000&pause=900&color=9202F0&background=BF32FF00&center=true&vCenter=true&width=435&lines=officially+pony+town's+ultron" alt="Typing SVG" /></a>
   <br><br>
-    <sub>  <p align="center"> ! nominations !
           </div>
-      <p align="center">  
-<sub><a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> ,
-<a href="https://github.com/pt-everypony">@pt-everypony</a> ,
-<a href="https://github.com/pt-fashion">@pt-fashion</a> ,
-<a href="https://github.com/piddlesjet">@pt-piddles.jet</a> ,
-<a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> ,
-<a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a> ,
-<a href="https://github.com/bunny-town">@bunny-town</a> ,
-<a href="https://github.com/marvelous-pt">@marvelous-pt</a></sub> ,
-<sub><a href="https://github.com/pt-of-christmas">@pt-of-christmas</a> ,
-<a href="https://github.com/pt-fandom">@pt-fandom</a> ,
-<a href="https://github.com/ponytowns-rewards">@ponytowns-rewards</a> ,
-<a href="https://github.com/pts-r0ttingeyes">@pts-r0ttingeyes</a>
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">pony　town　nominations</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">
+<sub><a href="https://github.com/pt-hall-of-media">@pt-hall-of-media</a> &nbsp;</sub>
+<sub><a href="https://github.com/pt-everypony">@pt-everypony</a> &nbsp;</sub>
+<sub><a href="https://github.com/piddlesjet">@pt-piddles.jet</a> &nbsp;</sub>
+<sub><a href="https://github.com/pt-ship-nominations">@pt-ship-nominations</a> &nbsp;</sub>
+<sub><a href="https://github.com/pt-walk-of-fame">@pt-walk-of-fame</a> &nbsp;</sub>
+<sub><a href="https://github.com/bunny-town">@bunny-town</a> &nbsp;</sub>
+<sub><a href="https://github.com/marvelous-pt">@marvelous-pt</a></sub> &nbsp;</sub>
+<sub><a href="https://github.com/pt-of-christmas">@pt-of-christmas</a> &nbsp;</sub>
+<sub><a href="https://github.com/pt-fandom">@pt-fandom</a> &nbsp;</sub>
+<sub><a href="https://github.com/ponytowns-rewards">@ponytowns-rewards</a> &nbsp;</sub>
+<sub><a href="https://github.com/pts-r0ttingeyes">@pts-r0ttingeyes</a> &nbsp;</sub>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<br>
     <br>
  <br><br>
 
