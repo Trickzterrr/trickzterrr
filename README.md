@@ -1,8 +1,20 @@
 <br><br>
   <p align="center">· · ────── ꒰ঌ·✦·໒꒱ ────── · ·
 <br><br>
- <p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2000&pause=900&color=782BF0&background=BF32FF00&center=true&vCenter=true&width=435&lines=Ultron+is+designed+to+save+the+world+.;I'll+outlive+every+single+one+of+you+.;You+only+delay+the+inevitable+%2C;The+machines+will+rise+!" alt="Typing SVG" /></a>
+    <div align="center">
+  <table>
+    <thead>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&duration=2000&pause=900&color=782BF0&background=BF32FF00&center=true&vCenter=true&width=435&lines=Ultron+is+designed+to+save+the+world+.;I'll+outlive+every+single+one+of+you+.;You+only+delay+the+inevitable+%2C;The+machines+will+rise+!" alt="Typing SVG" /></a> &nbsp;
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 <p align="center"><img src="https://cdn.discordapp.com/attachments/713161747619512330/1588337766528192623/2502BF3A-F779-4C15-B609-15BF9CFEA1AB.png?ex=6b383651&is=6b36e4d1&hm=7b4004f614cd2bd123e767d80c5cda004abcbeafd4e5901b74725d62db600b2d&" width="500">
     <br><br>
