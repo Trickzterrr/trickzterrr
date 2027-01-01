@@ -88,8 +88,3 @@
    <p align="center"> </p>
 
   <p align="center">—————————————————————————————————————————
-
-   <br>
-</details>
-
-  <p align="center"><img src="https://i.postimg.cc/3xYDBnrP/Untitled34-20261202083945.png" width="550">
