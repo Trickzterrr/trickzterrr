@@ -44,7 +44,7 @@
   <table>
     <thead>
       <tr>
-        <th align="center">pony　town　nominations</th>
+        <th align="center">${\color{#6522b6} \textsf{pony　town　nominations}}$</th></th>
       </tr>
     </thead>
     <tbody>
