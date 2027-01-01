@@ -2,7 +2,7 @@
   <table>
     <thead>
       <tr>
-        <th align="center">ᴘᴇᴀᴄᴇ　ɪɴ　ᴏᴜʀ　ᴛɪᴍᴇ</th>
+        <th align="center"><img src="title.svg" alt="Sign My Webs!" /></th>
       </tr>
     </thead>
     <tbody>
