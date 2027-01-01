@@ -1,5 +1,6 @@
 <br><br><br> 
-<p align="center"><sub>better viewed on desktop !!</sub>
+<p align="center"><sub>better viewed on desktop! </sub>
+<p align="center"><sub>art creds to my bff, yukoi </sub>
     <br><br>
   <p align="center">· · ────── ꒰ঌ·✦·໒꒱ ────── · ·
 <br><br>
