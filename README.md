@@ -1,5 +1,22 @@
-<br><br><br> 
-<p align="center"><sub>better viewed on desktop! </sub>
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">ᴘᴇᴀᴄᴇ　ɪɴ　ᴏᴜʀ　ᴛɪᴍᴇ</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">
+          <a href="https://ultron15.atabook.org/">新book</a> &nbsp;
+          <a href="https://ultronswife.straw.page">strawpage</a> &nbsp;
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<br>
 <p align="center"><sub>art creds to my BFF yukoi </sub>
     <br><br>
   <p align="center">· · ────── ꒰ঌ·✦·໒꒱ ────── · ·
