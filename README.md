@@ -13,7 +13,7 @@
   <table>
     <thead>
       <tr>
-        <th align="center">${\textsf[color[#6522b6}peace　in　our　time}}$</th>
+        <th align="center">peace　in　our　time</th>
       </tr>
     </thead>
     <tbody>
