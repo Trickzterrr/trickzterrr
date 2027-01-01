@@ -2,7 +2,7 @@
   <table>
     <thead>
       <tr>
-        <th align="center">peace in our time</th>
+        <th align="center"><code style="color purple">peace in our time</code></th>
       </tr>
     </thead>
     <tbody>
